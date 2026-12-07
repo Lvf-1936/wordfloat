@@ -1,0 +1,12 @@
+# 运行数据（本地词库与学习记录，不入库）
+words.json
+words.bak.json
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 打包中间产物
+build/
+*.spec
